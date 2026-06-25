@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="39809123-65af-4bbc-ab4e-104ea210b748" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/trabalho jogo lógica jun26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/git.ignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.630480979241438E-160" />
+      <entry key="S5" value="3.7157298196721005E-64" />
+      <entry key="S10" value="4.6247211596555927E-32" />
+      <entry key="S30" value="1.762325065110851E-10" />
+      <entry key="S60" value="5.148295491450405E-5" />
+      <entry key="M2" value="0.03116493978549805" />
+      <entry key="M5" value="1.8690638035588814" />
+      <entry key="M10" value="8.31436729695648" />
+      <entry key="M15" value="13.978184129043528" />
+      <entry key="M30" value="23.788816095205586" />
+      <entry key="H1" value="31.180605000092374" />
+      <entry key="H2" value="35.74046236150049" />
+      <entry key="H4" value="38.27616834618432" />
+      <entry key="D1" value="40.53236121197387" />
+      <entry key="W1" value="40.932851601827636" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0000000080114055" />
+      <entry key="M2" value="1.0001646688508" />
+      <entry key="M5" value="1.069150573550933" />
+      <entry key="M10" value="1.5244193402981183" />
+      <entry key="M15" value="2.0316599897662657" />
+      <entry key="M30" value="3.0307939281536824" />
+      <entry key="H1" value="3.8499039828908392" />
+      <entry key="H2" value="4.37626858633797" />
+      <entry key="H4" value="4.674907954203691" />
+      <entry key="D1" value="4.9438839134652355" />
+      <entry key="W1" value="4.991934731079433" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4255993353223206E-6" />
+      <entry key="MS500" value="0.06773287292779875" />
+      <entry key="S2" value="0.5101523296242289" />
+      <entry key="S5" value="0.7639764117771526" />
+      <entry key="S10" value="0.8740574419208115" />
+      <entry key="S30" value="0.9561220303139804" />
+      <entry key="S60" value="0.9778662374326599" />
+      <entry key="M2" value="1.0201018266720876" />
+      <entry key="M5" value="2.930822489348081" />
+      <entry key="M10" value="9.828391718450794" />
+      <entry key="M15" value="15.998491211985526" />
+      <entry key="M30" value="26.809834623632934" />
+      <entry key="H1" value="35.02400490295757" />
+      <entry key="H2" value="40.11296904413612" />
+      <entry key="H4" value="42.949052002636655" />
+      <entry key="D1" value="45.475886341035945" />
+      <entry key="W1" value="45.92473453336379" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FawEoPxGa9lQx5pNYgBVzWv5mD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="39809123-65af-4bbc-ab4e-104ea210b748" name="Changes" comment="" />
+      <created>1782326379957</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782326379957</updated>
+      <workItem from="1782326380971" duration="2399000" />
+      <workItem from="1782422261435" duration="1850000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/trabalho_jogo_lógica_jun26$main.coverage" NAME="main Coverage Results" MODIFIED="1782423069809" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
