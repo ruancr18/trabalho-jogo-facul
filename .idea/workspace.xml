@@ -4,115 +4,192 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="39809123-65af-4bbc-ab4e-104ea210b748" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/trabalho jogo lógica jun26.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/git.ignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="39809123-65af-4bbc-ab4e-104ea210b748" name="Changes" comment="1.0 o começo">
+      <change afterPath="$PROJECT_DIR$/asset/Enemy1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/Enemy2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/Player1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/bg_layer1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/bg_layer2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/enemy_shot.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/game_music.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/menu_bg.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/asset/player_shot.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/const.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/entity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/mediator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/proxy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/trabalho jogo lógica jun26.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/trabalho jogo lógica jun26.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ruancr18&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ruancr18/trabalho-jogo-facul.git&quot;,
+    &quot;accountId&quot;: &quot;0e05ac17-2ffc-4dba-b5cc-4ed5f1616806&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.630480979241438E-160" />
-      <entry key="S5" value="3.7157298196721005E-64" />
-      <entry key="S10" value="4.6247211596555927E-32" />
-      <entry key="S30" value="1.762325065110851E-10" />
-      <entry key="S60" value="5.148295491450405E-5" />
-      <entry key="M2" value="0.03116493978549805" />
-      <entry key="M5" value="1.8690638035588814" />
-      <entry key="M10" value="8.31436729695648" />
-      <entry key="M15" value="13.978184129043528" />
-      <entry key="M30" value="23.788816095205586" />
-      <entry key="H1" value="31.180605000092374" />
-      <entry key="H2" value="35.74046236150049" />
-      <entry key="H4" value="38.27616834618432" />
-      <entry key="D1" value="40.53236121197387" />
-      <entry key="W1" value="40.932851601827636" />
+      <entry key="MS100" value="1.0005847063987396" />
+      <entry key="MS500" value="1.2256251818656074" />
+      <entry key="S2" value="1.6892025764878154" />
+      <entry key="S5" value="1.861665603649354" />
+      <entry key="S10" value="1.928259448456817" />
+      <entry key="S30" value="1.9754906838779647" />
+      <entry key="S60" value="1.9876693190931691" />
+      <entry key="M2" value="1.9938155357475396" />
+      <entry key="M5" value="1.9975216108652885" />
+      <entry key="M10" value="1.9988153806075641" />
+      <entry key="M15" value="2.0013291429323594" />
+      <entry key="M30" value="2.194307641877326" />
+      <entry key="H1" value="5.08596125046695" />
+      <entry key="H2" value="15.29508892444008" />
+      <entry key="H4" value="29.925537686520716" />
+      <entry key="D1" value="54.06630580721698" />
+      <entry key="W1" value="59.9551524494207" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000080114055" />
-      <entry key="M2" value="1.0001646688508" />
-      <entry key="M5" value="1.069150573550933" />
-      <entry key="M10" value="1.5244193402981183" />
-      <entry key="M15" value="2.0316599897662657" />
-      <entry key="M30" value="3.0307939281536824" />
-      <entry key="H1" value="3.8499039828908392" />
-      <entry key="H2" value="4.37626858633797" />
-      <entry key="H4" value="4.674907954203691" />
-      <entry key="D1" value="4.9438839134652355" />
-      <entry key="W1" value="4.991934731079433" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="4.100793969424225E-203" />
+      <entry key="S30" value="3.448439809679587E-68" />
+      <entry key="S60" value="1.8569975254909702E-34" />
+      <entry key="M2" value="1.362716964556826E-17" />
+      <entry key="M5" value="1.7937514804709303E-7" />
+      <entry key="M10" value="4.236235910235307E-4" />
+      <entry key="M15" value="0.005673890895920434" />
+      <entry key="M30" value="0.08859117733985404" />
+      <entry key="H1" value="0.5543947956077571" />
+      <entry key="H2" value="1.815823293553345" />
+      <entry key="H4" value="3.5056928593258845" />
+      <entry key="D1" value="6.225515927004282" />
+      <entry key="W1" value="6.883415194744067" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4255993353223206E-6" />
-      <entry key="MS500" value="0.06773287292779875" />
-      <entry key="S2" value="0.5101523296242289" />
-      <entry key="S5" value="0.7639764117771526" />
-      <entry key="S10" value="0.8740574419208115" />
-      <entry key="S30" value="0.9561220303139804" />
-      <entry key="S60" value="0.9778662374326599" />
-      <entry key="M2" value="1.0201018266720876" />
-      <entry key="M5" value="2.930822489348081" />
-      <entry key="M10" value="9.828391718450794" />
-      <entry key="M15" value="15.998491211985526" />
-      <entry key="M30" value="26.809834623632934" />
-      <entry key="H1" value="35.02400490295757" />
-      <entry key="H2" value="40.11296904413612" />
-      <entry key="H4" value="42.949052002636655" />
-      <entry key="D1" value="45.475886341035945" />
-      <entry key="W1" value="45.92473453336379" />
+      <entry key="MS100" value="0.8182497270625655" />
+      <entry key="MS500" value="1.163939663486508" />
+      <entry key="S2" value="1.6615186465142995" />
+      <entry key="S5" value="1.8487409170094151" />
+      <entry key="S10" value="1.9214382090604711" />
+      <entry key="S30" value="1.9731319332600064" />
+      <entry key="S60" value="1.9864789744328957" />
+      <entry key="M2" value="1.993217594679814" />
+      <entry key="M5" value="1.9972819451867774" />
+      <entry key="M10" value="1.9991181137034457" />
+      <entry key="M15" value="2.006915225793059" />
+      <entry key="M30" value="2.2827715776764625" />
+      <entry key="H1" value="5.639834281507229" />
+      <entry key="H2" value="17.10983957835793" />
+      <entry key="H4" value="33.43010018452742" />
+      <entry key="D1" value="60.29146715431138" />
+      <entry key="W1" value="66.8385111471912" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3FawEoPxGa9lQx5pNYgBVzWv5mD" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Ruanc/Documents/estudos programação/univirtuas/trabalho jogo lógica jun26/asset&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Ruanc\Documents\estudos programação\univirtuas\trabalho jogo lógica jun26\asset" />
+      <recent name="C:\Users\Ruanc\Documents\estudos programação\univirtuas\trabalho jogo lógica jun26\assest" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Ruanc\Documents\estudos programação\univirtuas\trabalho jogo lógica jun26\src" />
+      <recent name="C:\Users\Ruanc\Documents\estudos programação\univirtuas\trabalho jogo lógica jun26\code" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="trabalho jogo lógica jun26" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -128,8 +205,23 @@
       <option name="presentableId" value="Default" />
       <updated>1782326379957</updated>
       <workItem from="1782326380971" duration="2399000" />
-      <workItem from="1782422261435" duration="1850000" />
+      <workItem from="1782422261435" duration="2535000" />
+      <workItem from="1782424811147" duration="849000" />
+      <workItem from="1782494300209" duration="64000" />
+      <workItem from="1782673695009" duration="2037000" />
+      <workItem from="1782600469022" duration="557000" />
+      <workItem from="1782681433790" duration="13409000" />
+      <workItem from="1782701259899" duration="844000" />
     </task>
+    <task id="LOCAL-00001" summary="1.0 o começo">
+      <option name="closed" value="true" />
+      <created>1782424790296</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782424790296</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -146,7 +238,11 @@
       </map>
     </option>
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="1.0 o começo" />
+    <option name="LAST_COMMIT_MESSAGE" value="1.0 o começo" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/trabalho_jogo_lógica_jun26$main.coverage" NAME="main Coverage Results" MODIFIED="1782423069809" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/trabalho_jogo_lógica_jun26$main.coverage" NAME="main Coverage Results" MODIFIED="1782701287029" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
